@@ -19,7 +19,7 @@ print("helper_misc  ->", hm.__file__)
 
 # %%  Get sample name and device information
 # Define data directory
-data_dir = Path(r"C:\Users\user\OneDrive\Desktop\CU Boulder Life\博四上\Tony_Ta_acr_sapphire\Cooldown_73_Line6-Tony_Ta_c_plane_01\T_14mK\新增資料夾")
+data_dir = Path(r"C:\Users\user\OneDrive\文件\GitHub\Measurements\Cooldown_78_Line6-QSD_CPW_w50g25_05\31mK\Resonator_1_4p973GHz")
 
 # Safety check
 if not data_dir.exists():
