@@ -19,7 +19,7 @@ print("helper_misc  ->", hm.__file__)
 
 # %%  Get sample name and device information
 # Define data directory
-data_dir = Path(r"E:\Measurement_BlueFors\Cooldown_1_Line_1-QSD_CPW_w6g3_01")
+data_dir = Path(r"E:\Measurement_BlueFors\Cooldown_1_Line_2-HTCav_02_QSD_CPW_w6g3_01")
 
 # Safety check
 if not data_dir.exists():
