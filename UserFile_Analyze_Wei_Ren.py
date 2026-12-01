@@ -19,7 +19,7 @@ print("helper_misc  ->", hm.__file__)
 
 # %%  Get sample name and device information
 # Define data directory
-data_dir = Path(r"C:\Users\user\OneDrive\文件\GitHub\Measurements\Cooldown_78_Line6-QSD_CPW_w50g25_05\most_recent_data")
+data_dir = Path(r"E:\Measurement_BlueFors\Cooldown_1_Line_1-QSD_CPW_w6g3_01")
 
 # Safety check
 if not data_dir.exists():
@@ -42,7 +42,7 @@ print(f"Sample name    : {sample_name}")
 # and get_temperature_from_path infers each resonator's temperature from
 # a "T_<value>mK" ancestor folder when present, falling back to
 # default_temperature_mK otherwise.
-default_temperature_mK = 15
+default_temperature_mK = 10
 
 chosen_resonators = hm.find_resonator_dirs(data_dir)
 
